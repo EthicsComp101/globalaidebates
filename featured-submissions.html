@@ -389,6 +389,55 @@ footer.site a{margin:0 8px}
 }
 .gad-work .gad-all-essays a:hover { text-decoration: underline; }
 .gad-work .gad-all-essays a::after { content: " →"; }
+
+.gad-work .finals-video-section { scroll-margin-top: 32px; margin-bottom: 3rem; }
+.gad-work .finals-video-section h4 {
+  margin: 1.5rem 0 .75rem;
+  color: #185fa5;
+  font: 700 14px/1.4 Arial, sans-serif;
+}
+.gad-work .finals-video-intro { margin: 0; font: 14px/1.5 Arial, sans-serif; color: #555; }
+.gad-work .finals-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 12px;
+}
+.gad-work .finals-video-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: #fff;
+}
+.gad-work .finals-video-card video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #111;
+}
+.gad-work .finals-video-card figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  min-height: 42px;
+  padding: 9px 12px;
+  font: 14px/1.4 Arial, sans-serif;
+}
+.gad-work .finals-placement {
+  padding: 3px 8px;
+  border-radius: 999px;
+  color: #374151;
+  background: #edf0f3;
+  font-size: 12px;
+  font-weight: 700;
+}
+.gad-work .finals-placement-gold { color: #624600; background: #fff1be; }
+.gad-work .finals-placement-silver { color: #364152; background: #e8edf3; }
+.gad-work .finals-placement-bronze { color: #733c1f; background: #f9e6d8; }
 /* Mobile */
 @media (max-width: 640px) {
   .gad-work .gad-video-meta { padding: 1.25rem 1.25rem 1.5rem; }
@@ -399,14 +448,69 @@ footer.site a{margin:0 8px}
 </style>
 <div class="gad-work">
   <div class="gad-section-label">Student Work</div>
-  <h1 class="from-h2" class="gad-page-title">Reading Room</h1>
+  <h1 class="from-h2 gad-page-title">Reading Room</h1>
   <p class="gad-page-sub">
     Speeches, essays, and live debate rounds from past Global AI Debates.
   </p>
+  <section class="finals-video-section" id="fall-2026-speech-videos" aria-labelledby="fall-2026-speech-videos-heading">
+    <div class="gad-season">
+      <h3 id="fall-2026-speech-videos-heading">Fall 2026</h3>
+      <span class="gad-season-tag">Latest</span>
+    </div>
+    <p class="finals-video-intro">Full speeches and judges’ Q&amp;A.</p>
+    <h4>Middle School Speech</h4>
+    <div class="finals-video-grid">
+      <figure class="finals-video-card">
+        <video controls playsinline preload="none" width="640" height="360" poster="media/fall-2026-speech-finals/yanna-yadav.jpg" aria-label="Yanna Yadav — Middle School Speech final and judges’ questions">
+          <source src="media/fall-2026-speech-finals/yanna-yadav.mp4" type="video/mp4">
+          <a href="media/fall-2026-speech-finals/yanna-yadav.mp4">Watch Yanna Yadav’s speech</a>
+        </video>
+        <figcaption><strong>Yanna Yadav</strong><span class="finals-placement finals-placement-gold">Gold</span></figcaption>
+      </figure>
+      <figure class="finals-video-card">
+        <video controls playsinline preload="none" width="640" height="360" poster="media/fall-2026-speech-finals/sophia-benavides.jpg" aria-label="Sophia Benavides — Middle School Speech final and judges’ questions">
+          <source src="media/fall-2026-speech-finals/sophia-benavides.mp4" type="video/mp4">
+          <a href="media/fall-2026-speech-finals/sophia-benavides.mp4">Watch Sophia Benavides’s speech</a>
+        </video>
+        <figcaption><strong>Sophia Benavides</strong><span class="finals-placement finals-placement-finalist">Finalist</span></figcaption>
+      </figure>
+      <figure class="finals-video-card">
+        <video controls playsinline preload="none" width="640" height="360" poster="media/fall-2026-speech-finals/claire-lee.jpg" aria-label="Claire Lee — Middle School Speech final and judges’ questions">
+          <source src="media/fall-2026-speech-finals/claire-lee.mp4" type="video/mp4">
+          <a href="media/fall-2026-speech-finals/claire-lee.mp4">Watch Claire Lee’s speech</a>
+        </video>
+        <figcaption><strong>Claire Lee</strong><span class="finals-placement finals-placement-finalist">Finalist</span></figcaption>
+      </figure>
+    </div>
+    <h4>High School Speech</h4>
+    <div class="finals-video-grid">
+      <figure class="finals-video-card">
+        <video controls playsinline preload="none" width="640" height="360" poster="media/fall-2026-speech-finals/jaein-han.jpg" aria-label="Jaein Han — High School Speech final and judges’ questions">
+          <source src="media/fall-2026-speech-finals/jaein-han.mp4" type="video/mp4">
+          <a href="media/fall-2026-speech-finals/jaein-han.mp4">Watch Jaein Han’s speech</a>
+        </video>
+        <figcaption><strong>Jaein Han</strong><span class="finals-placement finals-placement-gold">Gold</span></figcaption>
+      </figure>
+      <figure class="finals-video-card">
+        <video controls playsinline preload="none" width="640" height="360" poster="media/fall-2026-speech-finals/mysha-shangari.jpg" aria-label="Mysha Shangari — High School Speech final and judges’ questions">
+          <source src="media/fall-2026-speech-finals/mysha-shangari.mp4" type="video/mp4">
+          <a href="media/fall-2026-speech-finals/mysha-shangari.mp4">Watch Mysha Shangari’s speech</a>
+        </video>
+        <figcaption><strong>Mysha Shangari</strong><span class="finals-placement finals-placement-silver">Silver</span></figcaption>
+      </figure>
+      <figure class="finals-video-card">
+        <video controls playsinline preload="none" width="640" height="360" poster="media/fall-2026-speech-finals/cayla-shin.jpg" aria-label="Cayla Shin — High School Speech final and judges’ questions">
+          <source src="media/fall-2026-speech-finals/cayla-shin.mp4" type="video/mp4">
+          <a href="media/fall-2026-speech-finals/cayla-shin.mp4">Watch Cayla Shin’s speech</a>
+        </video>
+        <figcaption><strong>Cayla Shin</strong><span class="finals-placement finals-placement-bronze">Joint Bronze</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ===================== SPRING 2026 ===================== -->
   <div class="gad-season">
     <h3>Spring 2026</h3>
-    <span class="gad-season-tag">Latest</span>
   </div>
   <!-- Senior Speech Finals video -->
   <div class="gad-video-card">
